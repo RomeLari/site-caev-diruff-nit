@@ -26,15 +26,16 @@
 
   const mensagem = () =>
     `Olá, CAEV! Me chamo ${$('n') ? $('n').value || '[nome]' : '[nome]'} ` +
-    `(${$('t') ? $('t').value : ''}). Assunto: ${$('m') ? $('m').value : ''} Irei anexar a comprovação de inscrição no curso Direito UFF - Niterói.`;
+    `(${$('t') ? $('t').value : ''}). Assunto: ${$('m') ? $('m').value : ''} Irei anexar a comprovação de inscrição do curso Direito UFF - Niterói.`;
 
   const linkGmail = (corpo) =>
     `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONFIG.email)}` +
     `&su=${encodeURIComponent(ASSUNTO)}` +
     (corpo ? `&body=${encodeURIComponent(corpo)}` : '');
 
-  const linkWhats = (texto) =>
+  /*const linkWhats = (texto) =>
     `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(texto)}`;
+  */
 
   /* ---- Funções chamadas pelo HTML (definidas primeiro de propósito) ---- */
   window.sendMail = () => window.open(linkGmail(mensagem()), '_blank');
