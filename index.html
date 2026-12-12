@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAEV · Centro Acadêmico Evaristo de Veiga · Direito UFF Niterói</title>
+  <meta name="description" content="Guia do calouro e do estudante de Direito da UFF Niterói: fluxograma, horas complementares, extensão, ligas acadêmicas e contato com o CAEV.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ====================================================== -->
+  <!-- MENU DE NAVEGAÇÃO                                       -->
+  <!-- ====================================================== -->
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="#topo">
+        <img src="imagens/logo.jpg" alt="Logo do CAEV">
+        CAEV
+      </a>
+
+      <button class="menu-btn" aria-label="Menu"
+              onclick="document.getElementById('menu').classList.toggle('open')">☰ Menu</button>
+
+      <ul id="menu" onclick="this.classList.remove('open')">
+        <li><a href="#porque">Por que este site</a></li>
+        <li><a href="#fluxograma">Fluxograma</a></li>
+        <li><a href="#regulamentos">Regulamentos</a></li>
+        <li><a href="#ligas">Ligas</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- ====================================================== -->
+  <!-- TOPO / BOAS-VINDAS                                      -->
+  <!-- ====================================================== -->
+  <header class="hero" id="topo">
+    <div class="wrap">
+
+      <div>
+        <div class="kicker">Direito · UFF Niterói · Guia do Calouro</div>
+        <h1>Bem-vindo ao Direito da UFF. <em>Aqui você não fica perdido.</em></h1>
+        <p>
+          O Centro Acadêmico Evaristo de Veiga (CAEV) reuniu num só lugar o que todo estudante
+          precisa saber: o caminho do curso, as horas obrigatórias e como entrar na nossa comunidade.
+        </p>
+        <div class="btns">
+          <a class="btn btn-gold" href="#fluxograma">Ver o fluxograma</a>
+          <a class="btn btn-line" href="#contato">Entrar no grupo do CA</a>
+        </div>
+      </div>
+
+      <div class="hero-logo">
+        <img src="imagens/logo.jpg" alt="Logo do Centro Acadêmico Evaristo de Veiga">
+      </div>
+
+    </div>
+    <div class="hero-edge"></div>
+  </header>
+
+
+  <!-- ====================================================== -->
+  <!-- 01 · POR QUE O SITE EXISTE                              -->
+  <!-- ====================================================== -->
+  <section id="porque">
+    <div class="wrap">
+
+      <div class="sec-head">
+        <div class="num">01</div>
+        <h2>Por que este site existe</h2>
+        <p>
+          Informação fundamental do curso costuma estar espalhada em PDFs, grupos e conversas de corredor.
+          O CAEV criou este espaço para que ninguém descubra tarde demais que perdeu um prazo ou uma carga horária.
+        </p>
+      </div>
+
+      <div class="why">
+
+        <div class="card">
+          <div class="ico">🧭</div>
+          <h3>Orientar quem chega</h3>
+          <p>Calouros entendem desde o primeiro dia como o curso é organizado, período a período, e o que é preciso cumprir até a formatura.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico">📚</div>
+          <h3>Apoiar quem já está aqui</h3>
+          <p>Estudantes regulares têm à mão os regulamentos de horas complementares e de extensão para planejar a trajetória com antecedência.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico">🤝</div>
+          <h3>Aproximar a comunidade</h3>
+          <p>Ligas acadêmicas, grupo do CA e canais diretos de contato: tudo para você participar da vida acadêmica da faculdade.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================== -->
+  <!-- 02 · FLUXOGRAMA                                         -->
+  <!-- ====================================================== -->
+  <section id="fluxograma" class="alt">
+    <div class="wrap">
+
+      <div class="sec-head">
+        <div class="num">02</div>
+        <h2>Fluxograma do curso</h2>
+        <p>
+          Currículo 7.01.006 (UFF/Direito/Niterói), atualizado em 1º/2020. São 10 períodos, e as setas
+          indicam os pré-requisitos entre as disciplinas. Clique na imagem para ampliar.
+        </p>
+      </div>
+
+      <div class="flux-box">
+        <img id="fluximg" src="imagens/fluxograma.png" onclick="openLb()"
+             alt="Fluxograma do currículo de Direito da UFF Niterói, do 1º ao 10º período">
+      </div>
+      <p class="zoom-tip">🔍 Toque ou clique para ampliar · no celular, arraste para navegar</p>
+
+      <!-- Resumo de carga horária -->
+      <div class="stats">
+        <div class="stat"><b>3.120h</b><span>Disciplinas obrigatórias</span></div>
+        <div class="stat"><b>270h</b><span>Disciplinas optativas</span></div>
+        <div class="stat"><b>90h</b><span>Disciplinas eletivas</span></div>
+        <div class="stat"><b>220h</b><span>Atividades complementares</span></div>
+        <div class="stat"><b>370h</b><span>Atividades de extensão</span></div>
+      </div>
+      <p class="total">Valores conforme o quadro-resumo do fluxograma acima.</p>
+
+      <div class="dl">
+        <a class="btn btn-navy" href="imagens/fluxograma.png" download="Fluxograma_Direito_UFF.png">⬇ Baixar fluxograma</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ====================================================== -->
+  <!-- 03 · REGULAMENTOS                                       -->
+  <!-- ====================================================== -->
+  <section id="regulamentos">
+    <div class="wrap">
+
+      <div class="sec-head">
+        <div class="num">03</div>
+        <h2>Horas complementares e extensão</h2>
+        <p>
+          Duas exigências para colar grau que não aparecem em nenhuma disciplina. Comece cedo:
+          acumular aos poucos é muito mais leve do que correr no final.
+        </p>
+      </div>
+
+      <div class="regs">
+
+        <!-- Horas complementares -->
+        <div class="reg">
+          <span class="tag">Regulamento</span>
+          <h3>Atividades complementares</h3>
+          <div class="big">220h <small>exigidas no currículo</small></div>
+          <ul>
+            <li>Atividades acadêmicas fora da sala de aula: monitoria, iniciação científica, eventos, cursos, ligas, entre outras.</li>
+            <li>Guarde sempre os certificados e declarações.</li>
+            <li>Confira no regulamento quais atividades valem e o limite de horas por tipo.</li>
+          </ul>
+          <div class="btns">
+            <a class="btn btn-navy" href="https://direito.uff.br/wp-content/uploads/sites/292/2023/11/BS_ano-LVII_n.-215_17.11.2023_Regulamento-Atividades-Complementares.pdf" id="lnkComp">📄 Abrir regulamento</a>
+          </div>
+        </div>
+
+        <!-- Extensão -->
+        <div class="reg">
+          <span class="tag">Regulamento</span>
+          <h3>Atividades de extensão</h3>
+          <div class="big">370h <small>exigidas no currículo</small></div>
+          <ul>
+            <li>Curricularização da extensão: projetos e ações que levam o conhecimento da universidade à sociedade.</li>
+            <li>Podem ser cumpridas em projetos, programas, cursos e eventos de extensão.</li>
+            <li>Verifique no regulamento como cada modalidade é registrada e validada.</li>
+          </ul>
+          <div class="btns">
+            <a class="btn btn-navy" href="https://direito.uff.br/wp-content/uploads/sites/292/2023/11/BS_ano-LVII_n.-216_21.11.2023_Regulamento-Extensao.pdf" id="lnkExt" style="background:var(--brown)">📄 Abrir regulamento</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="note">
+        <b>Atenção:</b> este site é um guia de apoio. O texto oficial dos regulamentos, com prazos e regras
+        atualizadas, é o publicado pela Faculdade de Direito e pela UFF. Em caso de dúvida, vale sempre o documento oficial.
+      </div>
+
+      <!-- Perguntas frequentes -->
+      <div style="margin-top:34px">
+        <details>
+          <summary>Quando devo começar a juntar horas?</summary>
+          <p>A qualquer momento. Eventos, monitorias e projetos de extensão estão abertos a calouros, e distribuir as horas ao longo do curso evita sufoco antes da formatura.</p>
+        </details>
+        <details>
+          <summary>Preciso guardar comprovantes?</summary>
+          <p>Sim. Certificados e declarações são a prova das horas. Mantenha cópias digitais organizadas por tipo de atividade.</p>
+        </details>
+        <details>
+          <summary>Onde tiro dúvidas sobre o que conta como hora?</summary>
+          <p>Na coordenação do curso e na secretaria. Você também pode perguntar ao CAEV pelos canais da seção de contato.</p>
+        </details>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ====================================================== -->
+  <!-- 04 · LIGAS ACADÊMICAS                                   -->
+  <!-- (os cartões são criados pela lista LIGAS no final)      -->
+  <!-- ====================================================== -->
+  <section id="ligas" class="dark">
+    <div class="wrap">
+
+      <div class="sec-head">
+        <div class="num">04</div>
+        <h2>Ligas acadêmicas</h2>
+        <p>
+          Espaços de estudo, debate e prática ligados a áreas específicas do Direito.
+          Ótimos para somar horas e conhecer pessoas que compartilham seus interesses.
+        </p>
+      </div>
+
+      <div class="ligas" id="ligasGrid"></div>
+
+    </div>
+  </section>
+
+
+  <!-- ====================================================== -->
+  <!-- 05 · CONTATO                                            -->
+  <!-- ====================================================== -->
+  <section id="contato">
+    <div class="wrap">
+
+      <div class="sec-head">
+        <div class="num">05</div>
+        <h2>Fale com o CAEV e entre no grupo</h2>
+        <p>
+          Quer entrar no grupo do Centro Acadêmico, tirar uma dúvida ou propor uma ideia?
+          Escolha o canal mais cômodo para você.
+        </p>
+        <div class="watch">
+          <b>ATENÇÃO:</b>  Caso queira entrar no grupo do WhatsApp do Centro Acadêmico,
+            necessita do envio, por e-mail, do comprovante de aprovação e inscrição
+            no curso Direito UFF - Niterói.
+            Se houver solicitação disso sem as devidas requisições, será ignorado
+
+        </div>
+        
+      </div>
+
+      <div class="contact">
+
+        <!-- Botões diretos -->
+        <div class="ctas">
+          <a class="oculto" id="ctaWa" href="#" target="_blank" rel="noopener">
+            <div class="i">💬</div>
+            <div><b>WhatsApp</b><span>Peça para entrar no grupo do CA</span></div>
+          </a>
+          <a class="cta em" id="ctaMail" href="https://mail.google.com/mail/?view=cm&fs=1&to=CAEV.esd@id.uff.br&su=Contato%20pelo%20site%20do%20CAEV">
+            <div class="i">✉️</div>
+            <div><b>E-mail</b><span>Escreva direto para o CAEV</span></div>
+          </a>
+          <a class="cta ig" id="ctaIg" href="https://www.instagram.com/caevdireitouff/" target="_blank" rel="noopener">
+            <div class="i">📸</div>
+            <div><b>Instagram</b><span>Acompanhe avisos e eventos</span></div>
+          </a>
+        </div>
+
+        <!-- Formulário rápido -->
+        <form id="f" onsubmit="return false">
+          <h3>Mensagem rápida</h3>
+
+          <label for="n">Seu nome</label>
+          <input id="n" placeholder="Como você se chama?">
+
+          <label for="t">Turma / período</label>
+          <select id="t">
+            <option>Calouro(a)</option>
+            <option>2º ao 4º período</option>
+            <option>5º ao 7º período</option>
+            <option>8º ao 10º período</option>
+            <option>Outro</option>
+          </select>
+
+          <label for="m">Assunto</label>
+          <select id="m">
+            <option>Quero entrar no grupo do Centro Acadêmico.</option>
+            <option>Tenho uma dúvida sobre o curso</option>
+            <option>Quero conhecer as ligas acadêmicas</option>
+            <option>Outro assunto</option>
+          </select>
+
+          <div class="fbtns">
+            <button class="oculto" style="background:#1f6b4a" onclick="sendWa()">Enviar pelo WhatsApp</button>
+            <button class="btn btn-out" onclick="sendMail()">Enviar por e-mail</button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================== -->
+  <!-- RODAPÉ                                                  -->
+  <!-- ====================================================== -->
+  <footer>
+    <div class="wrap">
+      <img src="imagens/logo.jpg" alt="">
+      <b>Centro Acadêmico Evaristo de Veiga</b>
+      Faculdade de Direito · Universidade Federal Fluminense · Niterói<br>
+      Site informativo do CAEV, feito por estudantes, para estudantes.
+    </div>
+  </footer>
+
+
+  <!-- Fluxograma ampliado (abre ao clicar na imagem) -->
+  <div id="lb" onclick="closeLb()">
+    <button>✕ Fechar</button>
+    <img src="imagens/fluxograma.png" alt="Fluxograma ampliado">
+  </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
